@@ -1,0 +1,326 @@
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Product List With Cart</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="container">
+      <div class="product-list">
+        <h1>Desserts</h1>
+        <ul class="products">
+          <li class="product-item" data-id="waffle">
+            <img
+              src="assets/images/image-waffle-desktop.jpg"
+              alt="waffle"
+              tabindex="0"
+            />
+            <button class="add-to-cart">
+              <img src="assets/images/icon-add-to-cart.svg" alt="add-to-cart" />
+              <span>Add to Cart</span>
+            </button>
+            <p>Waffle</p>
+            <h2>Waffle with Berries</h2>
+            <span class="price">$5.00</span>
+          </li>
+
+          <li class="product-item" data-id="creme-brulee">
+            <img
+              src="assets/images/image-creme-brulee-desktop.jpg"
+              alt="creme brulee"
+              tabindex="0"
+            />
+            <button class="add-to-cart">
+              <img src="assets/images/icon-add-to-cart.svg" alt="add-to-cart" />
+              <span>Add to Cart</span>
+            </button>
+            <p>Creme Brulee</p>
+            <h2>Vanilla Bean Creme Brulee</h2>
+            <span class="price">$7.00</span>
+          </li>
+
+          <li class="product-item" data-id="macaron">
+            <img
+              src="assets/images/image-macaron-desktop.jpg"
+              alt="macaron"
+              tabindex="0"
+            />
+            <button class="add-to-cart">
+              <img src="assets/images/icon-add-to-cart.svg" alt="add-to-cart" />
+              <span>Add to Cart</span>
+            </button>
+            <p>Macaron</p>
+            <h2>Macaron Mix of Five</h2>
+            <span class="price">$8.00</span>
+          </li>
+
+          <li class="product-item" data-id="tiramisu">
+            <img
+              src="assets/images/image-tiramisu-desktop.jpg"
+              alt="tiramisu"
+              tabindex="0"
+            />
+            <button class="add-to-cart">
+              <img src="assets/images/icon-add-to-cart.svg" alt="add-to-cart" />
+              <span>Add to Cart</span>
+            </button>
+            <p>Tiramisu</p>
+            <h2>Classic Tiramisu</h2>
+            <span class="price">$5.50</span>
+          </li>
+
+          <li class="product-item" data-id="baklava">
+            <img
+              src="assets/images/image-baklava-desktop.jpg"
+              alt="baklava"
+              tabindex="0"
+            />
+            <button class="add-to-cart">
+              <img src="assets/images/icon-add-to-cart.svg" alt="add-to-cart" />
+              <span>Add to Cart</span>
+            </button>
+            <p>Baklava</p>
+            <h2>Pistachio Baklava</h2>
+            <span class="price">$4.00</span>
+          </li>
+
+          <li class="product-item" data-id="meringue">
+            <img
+              src="assets/images/image-meringue-desktop.jpg"
+              alt="meringue"
+              tabindex="0"
+            />
+            <button class="add-to-cart">
+              <img src="assets/images/icon-add-to-cart.svg" alt="add-to-cart" />
+              <span>Add to Cart</span>
+            </button>
+            <p>Pie</p>
+            <h2>Lemon Meringue Pie</h2>
+            <span class="price">$5.00</span>
+          </li>
+
+          <li class="product-item" data-id="cake">
+            <img
+              src="assets/images/image-cake-desktop.jpg"
+              alt="cake"
+              tabindex="0"
+            />
+            <button class="add-to-cart">
+              <img src="assets/images/icon-add-to-cart.svg" alt="add-to-cart" />
+              <span>Add to Cart</span>
+            </button>
+            <p>Cake</p>
+            <h2>Red Velvet Cake</h2>
+            <span class="price">$4.50</span>
+          </li>
+
+          <li class="product-item" data-id="brownie">
+            <img
+              src="assets/images/image-brownie-desktop.jpg"
+              alt="brownie"
+              tabindex="0"
+            />
+            <button class="add-to-cart">
+              <img src="assets/images/icon-add-to-cart.svg" alt="add-to-cart" />
+              <span>Add to Cart</span>
+            </button>
+            <p>Brownie</p>
+            <h2>Salted Caramel Brownie</h2>
+            <span class="price">$5.50</span>
+          </li>
+
+          <li class="product-item" data-id="panna-cotta">
+            <img
+              src="assets/images/image-panna-cotta-desktop.jpg"
+              alt="panna cotta"
+              tabindex="0"
+            />
+            <button class="add-to-cart">
+              <img src="assets/images/icon-add-to-cart.svg" alt="add-to-cart" />
+              <span>Add to Cart</span>
+            </button>
+            <p>Panna Cotta</p>
+            <h2>Vanilla Panna Cotta</h2>
+            <span class="price">$6.50</span>
+          </li>
+        </ul>
+      </div>
+      <div class="cart">
+        <h2>Your Cart(0)</h2>
+        <img src="assets/images/illustration-empty-cart.svg" alt="" />
+        <p class="cart-message">Your added item will appear here</p>
+      </div>
+
+      <div class="cart-orders">
+        <h2>Your Cart(<span class="cart-title">0</span>)</h2>
+        <ul class="cart-orders-object">
+          <!-- Cart items -->
+          <li class="cart-order-item">
+            <div class="cart-order-details">
+              <div class="cart-order-info">
+                <h4>Classic Tiramisu</h4>
+                <span class="cart-order-quantity">1x</span>
+                <span class="cart-order-price">@ $5.50</span>
+                <span class="cart-order-total">$5.50</span>
+              </div>
+              <div class="cart-order-image">
+                <img
+                  src="assets/images/icon-remove-item.svg"
+                  alt="icon-remove-item"
+                />
+              </div>
+            </div>
+          </li>
+
+          <li class="cart-order-item">
+            <div class="cart-order-details">
+              <div class="cart-order-info">
+                <h4>Vanilla Bean Creme Brulee</h4>
+                <span class="cart-order-quantity">4x</span>
+                <span class="cart-order-price">@ $7.00</span>
+                <span class="cart-order-total">$28.00</span>
+              </div>
+              <div class="cart-order-image">
+                <img
+                  src="assets/images/icon-remove-item.svg"
+                  alt="icon-remove-item"
+                />
+              </div>
+            </div>
+          </li>
+
+          <li class="cart-order-item">
+            <div class="cart-order-details">
+              <div class="cart-order-info">
+                <h4>Vanilla Panna Cotta</h4>
+                <span class="cart-order-quantity">2x</span>
+                <span class="cart-order-price">@ $6.50</span>
+                <span class="cart-order-total">$13.00</span>
+              </div>
+              <div class="cart-order-image">
+                <img
+                  src="assets/images/icon-remove-item.svg"
+                  alt="icon-remove-item"
+                />
+              </div>
+            </div>
+          </li>
+
+          <!-- Order Summary and Info: moved outside the <ul> -->
+        </ul>
+
+        <div class="cartFooter">
+          <div class="total-order">
+            <h5>Order Total</h5>
+            <h3 class="total-price">$46.50</h3>
+          </div>
+
+          <div class="carbon-netural">
+            <p>
+              <img
+                src="assets/images/icon-carbon-neutral.svg"
+                alt="icon-carbon-neutral"
+              />
+              <span>This is a carbon-neutral delivery</span>
+            </p>
+          </div>
+          <!-- Confirm order button inside a list item is acceptable -->
+          <div>
+            <button class="confirm-order">Confirm Order</button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="overlay hidden">
+      <div class="order-confirmed">
+        <div class="order-confirmed-img" data-id="icon-order-confirmed">
+          <img
+            src="assets/images/icon-order-confirmed.svg"
+            alt="icon-order-confirmed"
+          />
+
+          <h1>Order Confirmed</h1>
+          <p>We hope you enjoy your food!</p>
+        </div>
+        <div class="order-confirmed-list">
+          <div class="cart-orders-list">
+            <ul class="cart-orders-list">
+              <!-- Cart items -->
+              <li class="cart-order-item">
+                <div class="cart-img">
+                  <img
+                    src="assets/images/image-tiramisu-thumbnail.jpg"
+                    alt=""
+                  />
+                </div>
+                <div class="cart-order-details">
+                  <div class="cart-order-info">
+                    <h4>Classic Tiramisu</h4>
+                    <span class="cart-order-quantity">1x</span>
+                    <span class="cart-order-price">@ $5.50</span>
+                  </div>
+                  <div class="cart-order-image">
+                    <span class="cart-order-total">$5.50</span>
+                  </div>
+                </div>
+              </li>
+
+              <li class="cart-order-item">
+                <div class="cart-img" data-id="creme-brulee">
+                  <img
+                    src="assets/images/image-creme-brulee-thumbnail.jpg"
+                    alt=""
+                  />
+                </div>
+                <div class="cart-order-details">
+                  <div class="cart-order-info">
+                    <h4>Vanilla Bean Creme Brulee</h4>
+                    <span class="cart-order-quantity">4x</span>
+                    <span class="cart-order-price">@ $7.00</span>
+                  </div>
+                  <div class="cart-order-image">
+                    <span class="cart-order-total">$28.00</span>
+                  </div>
+                </div>
+              </li>
+
+              <li class="cart-order-item">
+                <div class="cart-img">
+                  <img
+                    src="assets/images/image-panna-cotta-thumbnail.jpg"
+                    alt=""
+                  />
+                </div>
+
+                <div class="cart-order-details">
+                  <div class="cart-order-info">
+                    <h4>Vanilla Panna Cotta</h4>
+                    <span class="cart-order-quantity">2x</span>
+                    <span class="cart-order-price">@ $6.50</span>
+                  </div>
+                  <div class="cart-order-image">
+                    <span class="cart-order-total">$13.00</span>
+                  </div>
+                </div>
+              </li>
+            </ul>
+            <div class="cart-order-footer">
+              <div class="total-order">
+                <h5>Order Total</h5>
+                <h3 class="total-price">$46.50</h3>
+              </div>
+            </div>
+
+            <div>
+              <button class="start-new-order">Start New Order</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </body>
+
+  <script src="script.js" defer></script>
+</html>
